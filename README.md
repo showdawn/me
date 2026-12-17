@@ -16,7 +16,7 @@ The personal website of Sachidananda (Sachin) Singh, an engineering leader worki
 
 ## Maintaining the site
 
-The site is static HTML, CSS and JavaScript. Edit the relevant page, keep navigation and metadata consistent, and update the sitemap when adding a page. GitHub Pages publishes the main branch through the existing deployment workflow.
+The site is static HTML, CSS and JavaScript. Edit the relevant page, keep navigation and metadata consistent, and update the sitemap when adding a page. Cloudflare Pages automatically publishes the `main` branch (project `me`, static root with no build step) to `sachidanandasingh.com` and `www.sachidanandasingh.com`, with DNS and HTTPS managed by Cloudflare.
 
 Only public material belongs in this repository. Employment project summaries describe experience and do not include employer source code.
 
